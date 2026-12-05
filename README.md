@@ -6,6 +6,23 @@ DID_COUNT files how many of those notes sit in the current week, Monday through 
 
 The install flag `didEnabled` decides whether the job files or skips. When the flag is off, notes can still be saved and the job records a skip without writing a slip. When the flag is on, the slip stores the count and the line. People who ask for notices see an in-app message when a week is filed.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Today.** Write the sentence for the current day, or open the one already saved.
+- **Notes.** Read and edit every sentence you are allowed to see. One note per person per day.
+- **This week.** A seven-day board and the filed slip for Monday through Sunday.
+- **Shelf.** Notes dated before the current week, including last week's sentence.
+- **Places.** The same notes gathered by the place you typed, such as mailbox or stairwell.
+- **Slips.** Every week DID_COUNT has filed, with the count and the line.
+- **CSV.** Download your notes, or every note if your role may export the install.
+- **Dark and light.** An apricot ground in the light theme and ink type that stays readable in the dark theme.
+- **Journal.** Essays about writing one sentence and about how the week count is filed.
+- **Office.** People, roles, jobs, audit, settings, messages, plans, and the media register.
+- **didEnabled.** A flag on the install. Off means DID_COUNT skips. On means it files the count.
+- **Staff limits.** Staff cannot edit roles and cannot delete users. The server actions enforce both limits.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Middleware guards the desk, the office, and the CSV route. There is no Redis, no email delivery, no checkout, no file upload, and no live model.
