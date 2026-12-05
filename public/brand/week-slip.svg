@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Week slip">
+  <rect width="240" height="120" rx="18" fill="#fff8f1" stroke="#241812" stroke-width="3"/>
+  <text x="20" y="36" font-family="Georgia, serif" font-size="14" fill="#8d3f22">DID_COUNT</text>
+  <text x="20" y="78" font-family="Georgia, serif" font-size="28" fill="#241812">4 notes this week</text>
+</svg>
